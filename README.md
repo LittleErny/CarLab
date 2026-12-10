@@ -21,8 +21,8 @@ Third, the project provides consulting services in the form of a chat. Our chatb
 2. **Copy repo to your PC**:
 
    ```bash
-   git clone https://mygit.th-deg.de/ma06524/sas-thd
-   cd sas-thd
+   git clone https://github.com/LittleErny/CarLab
+   cd CarLab
    ```
 
  3. **Create a virtual environment:**
@@ -53,7 +53,7 @@ Third, the project provides consulting services in the form of a chat. Our chatb
 To run the app, see the **Basic Usage** section.
 
 ## Data
-The Dataset used in our project can be found on [Kaggle](https://www.kaggle.com/datasets/shaunoilund/auto-sales-ebay-germany-random-50k-cleaned/) free of charge. The dataset is distributed with *CC0 1.0 Universal* Linence, which allows copying, modifying, distributing and performing the work without asking permission. 
+The Dataset used in our project can be found on [Kaggle](https://www.kaggle.com/datasets/shaunoilund/auto-sales-ebay-germany-random-50k-cleaned/) free of charge. The dataset is distributed with *CC0 1.0 Universal* License, which allows copying, modifying, distributing and performing the work without asking permission. 
 
 If you want to see the data description, as well as approaches of handling outliers and creating fake data, please see the [Data](https://mygit.th-deg.de/ma06524/sas-thd/-/wikis/Data) page in our Wiki or run the project.
 
